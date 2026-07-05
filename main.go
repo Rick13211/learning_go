@@ -3,5 +3,10 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Print("Hello Go World!\n")
+
+	var tasks = []string{"Watch SCARFACE", "Do your home work"}
+
+	for index,task := range tasks {
+		fmt.Printf("%d. %s\n", index+1, task)
+	}
 }
